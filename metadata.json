@@ -1,0 +1,6 @@
+{
+  "name": "Iron Vanguard",
+  "description": "Offline 3D realistic modern main battle tank combat game with destructible environments, physics-based ballistics, detailed MBT armor customization, and a multi-mission single-player campaign.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

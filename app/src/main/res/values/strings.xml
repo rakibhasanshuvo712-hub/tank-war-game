@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Iron Vanguard</string>
+    <string name="tagline">OFFLINE ARMORED WARFARE SIMULATOR</string>
+    <string name="nav_command">COMMAND</string>
+    <string name="nav_campaign">CAMPAIGN</string>
+    <string name="nav_hangar">ARMOR BAY</string>
+    <string name="nav_arsenal">CODEX</string>
+    <string name="action_deploy">DEPLOY MISSION</string>
+    <string name="action_customize">ARMOR BAY</string>
+    <string name="action_fire">FIRE</string>
+    <string name="action_optics">OPTICS</string>
+    <string name="action_smoke">SMOKE</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_resume">RESUME COMBAT</string>
+    <string name="action_restart">RESTART OP</string>
+    <string name="action_abort">RETURN TO HQ</string>
+    <string name="action_next_mission">NEXT OPERATION</string>
+    <string name="label_credits">WAR CREDITS</string>
+    <string name="label_active_mbt">ACTIVE MBT</string>
+    <string name="label_armor_upgrades">SPECIALIZED ARMOR</string>
+    <string name="label_camo_livery">CAMO LIVERY</string>
+    <string name="label_powerpack">POWERPACK &amp; FCS</string>
+    <string name="label_shell_loadout">SHELL BALLISTICS</string>
+    <string name="label_victory">MISSION ACCOMPLISHED</string>
+    <string name="label_defeat">VEHICLE DESTROYED</string>
+</resources>
